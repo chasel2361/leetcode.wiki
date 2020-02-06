@@ -1,6 +1,3 @@
-
-這裡將用來記錄我所解過的leetcode題目
-
 ## 不分類
 * [0001. Two Sum]()
 * [0014. Longest Common Prefix]()
