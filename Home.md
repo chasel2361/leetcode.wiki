@@ -6,8 +6,8 @@
 * [0014. Longest Common Prefix](https://github.com/chasel2361/leetcode/wiki/0014.-Longest-Common-Prefix)
 
 ## Two Pointer
-* [0015. 3Sum]()
-* [0905. Sort Array By Parity]()
+* [0015. 3Sum](https://github.com/chasel2361/leetcode/wiki/0015.-3Sum)
+* [0905. Sort Array By Parity](https://github.com/chasel2361/leetcode/wiki/0905.-Sort-Array-By-Parity)
 
 ## Linked Lists
 * [0021. Merge Two Sorted Lists]()
