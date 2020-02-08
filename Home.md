@@ -3,10 +3,10 @@
 
 ## 不分類
 * [0001. Two Sum](https://github.com/chasel2361/leetcode/wiki/0001.-Two-Sum)
-* [0014. Longest Common Prefix]()
+* [0014. Longest Common Prefix](https://github.com/chasel2361/leetcode/wiki/0014.-Longest-Common-Prefix)
 
 ## Two Pointer
-* [0014. Longest Common Prefix]()
+* [0015. 3Sum]()
 * [0905. Sort Array By Parity]()
 
 ## Linked Lists
