@@ -19,17 +19,17 @@
 * [0026. Remove Duplicates from Sorted Array](https://github.com/chasel2361/leetcode/wiki/0026.-Remove-Duplicates-from-Sorted-Array)
 
 ## Binary Search
-* [0035. Search Insert Position(待補)]()
+* [0035. Search Insert Position](https://github.com/chasel2361/leetcode/wiki/0035.-Search-Insert-Position)
 
 ## Dynamic Programming
-* [0053. Maximum Subarray(待補)]()
-* [0070. Climbing Stairs(待補)]()
-* [0062. Unique Paths(待補)]()
-* [0063. Unique Paths II(待補)]()
-* [0096. Unique Binary Search Tree(待補)]()
-* [0198. House Robber(待補)]()
-* [0213. House Robber II(待補)]()
-* [0121. Best Time to Buy and Sell Stock(待補)]()
+* [0053. Maximum Subarray](https://github.com/chasel2361/leetcode/wiki/0053.-Maximum-Subarray)
+* [0070. Climbing Stairs](https://github.com/chasel2361/leetcode/wiki/0070.-Climbing-Stairs)
+* [0062. Unique Paths](https://github.com/chasel2361/leetcode/wiki/0062.-Unique-Paths)
+* [0063. Unique Paths II](https://github.com/chasel2361/leetcode/wiki/0063.-Unique-Paths-II)
+* [0096. Unique Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0096.-Unique-Binary-Search-Tree)
+* [0198. House Robber](https://github.com/chasel2361/leetcode/wiki/0198.-House-Robber)
+* [0213. House Robber II](https://github.com/chasel2361/leetcode/wiki/0213.-House-Robber-II)
+* [0121. Best Time to Buy and Sell Stock](https://github.com/chasel2361/leetcode/wiki/0121.-Best-Time-to-Buy-and-Sell-Stock)
 
 ## String manipulation
 * [0067. Add Binary(待補)]()
