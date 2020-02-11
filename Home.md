@@ -32,21 +32,21 @@
 * [0121. Best Time to Buy and Sell Stock](https://github.com/chasel2361/leetcode/wiki/0121.-Best-Time-to-Buy-and-Sell-Stock)
 
 ## String manipulation
-* [0067. Add Binary(待補)]()
+* [0067. Add Binary](https://github.com/chasel2361/leetcode/wiki/0067.-Add-Binary)
 
 ## Bitwise Operation
-* [0089. Gray Code(待補)]()
-* [0136. Single Number(待補)]()
+* [0089. Gray Code](https://github.com/chasel2361/leetcode/wiki/0089.-Gray-Code)
+* [0136. Single Number](https://github.com/chasel2361/leetcode/wiki/0136.-Single-Number)
 
 ## Tree
-* [0100. Same Tree(待補)]()
-* [0101. Symmetric Tree(待補)]()
-* [0094. Binary Tree Inorder Traversal(待補)]()
-* [0124. Binary Tree Maximum Path Sum(待補)]()
-* [0111. Minimum Depth of Binary Tree(待補)]()
-* [0110. Balanced Binary Tree(待補)]()
-* [0144. Binary Tree Preorder Traversal(待補)]()
-* [0145. Binary Tree Postorder Traversal(待補)]()
+* [0100. Same Tree](https://github.com/chasel2361/leetcode/wiki/0100.-Same-Tree)
+* [0101. Symmetric Tree](https://github.com/chasel2361/leetcode/wiki/0101.-Symmetric-Tree)
+* [0094. Binary Tree Inorder Traversal](https://github.com/chasel2361/leetcode/wiki/0094.-Binary-Tree-Inorder-Traversal)
+* [0124. Binary Tree Maximum Path Sum](https://github.com/chasel2361/leetcode/wiki/0124.-Binary-Tree-Maximum-Path-Sum)
+* [0111. Minimum Depth of Binary Tree](https://github.com/chasel2361/leetcode/wiki/0111.-Minimum-Depth-of-Binary-Tree)
+* [0110. Balanced Binary Tree](https://github.com/chasel2361/leetcode/wiki/0110.-Balanced-Binary-Tree)
+* [0144. Binary Tree Preorder Traversal](https://github.com/chasel2361/leetcode/wiki/0144.-Binary-Tree-Preorder-Traversal)
+* [0145. Binary Tree Postorder Traversal](https://github.com/chasel2361/leetcode/wiki/0145.-Binary-Tree-Postorder-Traversal)
 
 ## Binary Search Tree
 * [0098. Validate Binary Search Tree(待補)]()
