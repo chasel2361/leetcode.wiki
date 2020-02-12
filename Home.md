@@ -49,19 +49,19 @@
 * [0145. Binary Tree Postorder Traversal](https://github.com/chasel2361/leetcode/wiki/0145.-Binary-Tree-Postorder-Traversal)
 
 ## Binary Search Tree
-* [0098. Validate Binary Search Tree(待補)]()
-* [0700. Search in a Binary Search Tree(待補)]()
-* [0108. Convert Sorted Array to Binary Search Tree(待補)]()
-* [0109. Convert Sorted List to Binary Search Tree(待補)]()
+* [0098. Validate Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0098.-Validate-Binary-Search-Tree)
+* [0700. Search in a Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0700.-Search-in-a-Binary-Search-Tree)
+* [0108. Convert Sorted Array to Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0108.-Convert-Sorted-Array-to-Binary-Search-Tree)
+* [0109. Convert Sorted List to Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0109.-Convert-Sorted-List-to-Binary-Search-Tree)
 
 ## Array
-* [0283. Move Zeros(待補)]()
-* [0189. Rotate Array(待補)]()
-* [0977. Squares of a Sorted Array(待補)]()
+* [0283. Move Zeros](https://github.com/chasel2361/leetcode/wiki/0283.-Move-Zeros)
+* [0189. Rotate Array](https://github.com/chasel2361/leetcode/wiki/0189.-Rotate-Array)
+* [0977. Squares of a Sorted Array](https://github.com/chasel2361/leetcode/wiki/0977.-Squares-of-a-Sorted-Array)
 
 ## Boyer-Moore Voting
-* [0169. Majority Element(待補)]()
-* [0229. Majority Element II(待補)]()
+* [0169. Majority Element](https://github.com/chasel2361/leetcode/wiki/0169.-Majority-Element)
+* [0229. Majority Element II](https://github.com/chasel2361/leetcode/wiki/0229.-Majority-Element-II)
 
 ## Merge Sort
-* [0148. Sort List(待補)]()
+* [0148. Sort List](https://github.com/chasel2361/leetcode/wiki/0148.-Sort-List)
