@@ -58,6 +58,7 @@
 * [0283. Move Zeros](https://github.com/chasel2361/leetcode/wiki/0283.-Move-Zeros)
 * [0189. Rotate Array](https://github.com/chasel2361/leetcode/wiki/0189.-Rotate-Array)
 * [0977. Squares of a Sorted Array](https://github.com/chasel2361/leetcode/wiki/0977.-Squares-of-a-Sorted-Array)
+* [0088. Merge Sorted Array](https://github.com/chasel2361/leetcode/wiki/0088.-Merge-Sorted-Array)
 
 ## Boyer-Moore Voting
 * [0169. Majority Element](https://github.com/chasel2361/leetcode/wiki/0169.-Majority-Element)
