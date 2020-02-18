@@ -67,3 +67,6 @@
 
 ## Merge Sort
 * [0148. Sort List](https://github.com/chasel2361/leetcode/wiki/0148.-Sort-List)
+
+## Hash Table
+* [1160. Find Words That Can Be Formed by Characters](https://github.com/chasel2361/leetcode/wiki/1160.-Find-Words-That-Can-Be-Formed-by-Characters)
