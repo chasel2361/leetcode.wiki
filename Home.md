@@ -71,4 +71,4 @@
 
 ## Hash Table
 * [1160. Find Words That Can Be Formed by Characters](https://github.com/chasel2361/leetcode/wiki/1160.-Find-Words-That-Can-Be-Formed-by-Characters)
-* [242. Valid Anagram](https://github.com/chasel2361/leetcode/wiki/242.-Valid-Anagram)
+* [0242. Valid Anagram](https://github.com/chasel2361/leetcode/wiki/242.-Valid-Anagram)
