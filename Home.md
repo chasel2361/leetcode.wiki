@@ -47,6 +47,7 @@
 * [0110. Balanced Binary Tree](https://github.com/chasel2361/leetcode/wiki/0110.-Balanced-Binary-Tree)
 * [0144. Binary Tree Preorder Traversal](https://github.com/chasel2361/leetcode/wiki/0144.-Binary-Tree-Preorder-Traversal)
 * [0145. Binary Tree Postorder Traversal](https://github.com/chasel2361/leetcode/wiki/0145.-Binary-Tree-Postorder-Traversal)
+* [0257. Binary Tree Paths](https://github.com/chasel2361/leetcode/wiki/0257.-Binary-Tree-Paths)
 
 ## Binary Search Tree
 * [0098. Validate Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0098.-Validate-Binary-Search-Tree)
