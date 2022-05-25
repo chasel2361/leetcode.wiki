@@ -14,6 +14,7 @@
 * [0083. Remove Duplicates from Sorted List](https://github.com/chasel2361/leetcode/wiki/0083.-Remove-Duplicates-from-Sorted-List)
 * [0092. Reverse Linked List II](https://github.com/chasel2361/leetcode/wiki/0092.-Reverse-Linked-List-II)
 * [0141. Linked List Cycle](https://github.com/chasel2361/leetcode/wiki/0141.-Linked-List-Cycle)
+* [0160. Intersection of Two Linked Lists](https://github.com/chasel2361/leetcode/wiki/0160.-Intersection-of-Two-Linked-Lists)
 
 ## In-Place
 * [0026. Remove Duplicates from Sorted Array](https://github.com/chasel2361/leetcode/wiki/0026.-Remove-Duplicates-from-Sorted-Array)
