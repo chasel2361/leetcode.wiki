@@ -75,3 +75,6 @@
 ## Hash Table
 * [1160. Find Words That Can Be Formed by Characters](https://github.com/chasel2361/leetcode/wiki/1160.-Find-Words-That-Can-Be-Formed-by-Characters)
 * [0242. Valid Anagram](https://github.com/chasel2361/leetcode/wiki/242.-Valid-Anagram)
+
+## DFS
+* [0200. Number of Islands](https://github.com/chasel2361/leetcode/wiki/0200.-Number-of-Islands)
