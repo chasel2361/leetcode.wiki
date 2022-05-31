@@ -49,7 +49,6 @@
 * [0144. Binary Tree Preorder Traversal](https://github.com/chasel2361/leetcode/wiki/0144.-Binary-Tree-Preorder-Traversal)
 * [0145. Binary Tree Postorder Traversal](https://github.com/chasel2361/leetcode/wiki/0145.-Binary-Tree-Postorder-Traversal)
 * [0257. Binary Tree Paths](https://github.com/chasel2361/leetcode/wiki/0257.-Binary-Tree-Paths)
-* [1161. Maximum Level Sum of a Binary Tree](https://github.com/chasel2361/leetcode/wiki/1161.-Maximum-Level-Sum-of-a-Binary-Tree)
 
 ## Binary Search Tree
 * [0098. Validate Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0098.-Validate-Binary-Search-Tree)
@@ -75,6 +74,10 @@
 ## Hash Table
 * [1160. Find Words That Can Be Formed by Characters](https://github.com/chasel2361/leetcode/wiki/1160.-Find-Words-That-Can-Be-Formed-by-Characters)
 * [0242. Valid Anagram](https://github.com/chasel2361/leetcode/wiki/242.-Valid-Anagram)
+
+## BFS
+* [1161. Maximum Level Sum of a Binary Tree](https://github.com/chasel2361/leetcode/wiki/1161.-Maximum-Level-Sum-of-a-Binary-Tree)
+* [0199. Binary Tree Right Side View](https://github.com/chasel2361/leetcode/wiki/0199.-Binary-Tree-Right-Side-View)
 
 ## DFS
 * [0200. Number of Islands](https://github.com/chasel2361/leetcode/wiki/0200.-Number-of-Islands)
