@@ -62,6 +62,7 @@
 * [0977. Squares of a Sorted Array](https://github.com/chasel2361/leetcode/wiki/0977.-Squares-of-a-Sorted-Array)
 * [0088. Merge Sorted Array](https://github.com/chasel2361/leetcode/wiki/0088.-Merge-Sorted-Array)
 * [0986. Interval List Intersections](https://github.com/chasel2361/leetcode/wiki/0986.-Interval-List-Intersections)
+* [0204. Count Primes](https://github.com/chasel2361/leetcode/wiki/0204.-Count-Primes)
 * [0238. Product of Array Except Self](https://github.com/chasel2361/leetcode/wiki/0238.-Product-of-Array-Except-Self)
 
 ## Boyer-Moore Voting
@@ -74,6 +75,7 @@
 ## Hash Table
 * [1160. Find Words That Can Be Formed by Characters](https://github.com/chasel2361/leetcode/wiki/1160.-Find-Words-That-Can-Be-Formed-by-Characters)
 * [0242. Valid Anagram](https://github.com/chasel2361/leetcode/wiki/242.-Valid-Anagram)
+* [0819. Most Common Word](https://github.com/chasel2361/leetcode/wiki/0819.-Most-Common-Word)
 
 ## BFS
 * [1161. Maximum Level Sum of a Binary Tree](https://github.com/chasel2361/leetcode/wiki/1161.-Maximum-Level-Sum-of-a-Binary-Tree)
