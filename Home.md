@@ -49,6 +49,7 @@
 * [0144. Binary Tree Preorder Traversal](https://github.com/chasel2361/leetcode/wiki/0144.-Binary-Tree-Preorder-Traversal)
 * [0145. Binary Tree Postorder Traversal](https://github.com/chasel2361/leetcode/wiki/0145.-Binary-Tree-Postorder-Traversal)
 * [0257. Binary Tree Paths](https://github.com/chasel2361/leetcode/wiki/0257.-Binary-Tree-Paths)
+* [0226. Invert Binary Tree](https://github.com/chasel2361/leetcode/wiki/0226.-Invert-Binary-Tree)
 
 ## Binary Search Tree
 * [0098. Validate Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0098.-Validate-Binary-Search-Tree)
@@ -64,6 +65,7 @@
 * [0986. Interval List Intersections](https://github.com/chasel2361/leetcode/wiki/0986.-Interval-List-Intersections)
 * [0204. Count Primes](https://github.com/chasel2361/leetcode/wiki/0204.-Count-Primes)
 * [0238. Product of Array Except Self](https://github.com/chasel2361/leetcode/wiki/0238.-Product-of-Array-Except-Self)
+* [0204. Count Primes](https://github.com/chasel2361/leetcode/wiki/0204.-Count-Primes)
 
 ## Boyer-Moore Voting
 * [0169. Majority Element](https://github.com/chasel2361/leetcode/wiki/0169.-Majority-Element)
@@ -76,10 +78,13 @@
 * [1160. Find Words That Can Be Formed by Characters](https://github.com/chasel2361/leetcode/wiki/1160.-Find-Words-That-Can-Be-Formed-by-Characters)
 * [0242. Valid Anagram](https://github.com/chasel2361/leetcode/wiki/242.-Valid-Anagram)
 * [0819. Most Common Word](https://github.com/chasel2361/leetcode/wiki/0819.-Most-Common-Word)
+* [0217. Contains Duplicate](https://github.com/chasel2361/leetcode/wiki/0217.-Contains-Duplicate)
 
 ## BFS
 * [1161. Maximum Level Sum of a Binary Tree](https://github.com/chasel2361/leetcode/wiki/1161.-Maximum-Level-Sum-of-a-Binary-Tree)
 * [0199. Binary Tree Right Side View](https://github.com/chasel2361/leetcode/wiki/0199.-Binary-Tree-Right-Side-View)
+* [0226. Invert Binary Tree](https://github.com/chasel2361/leetcode/wiki/0226.-Invert-Binary-Tree)
 
 ## DFS
 * [0200. Number of Islands](https://github.com/chasel2361/leetcode/wiki/0200.-Number-of-Islands)
+* [0226. Invert Binary Tree](https://github.com/chasel2361/leetcode/wiki/0226.-Invert-Binary-Tree)
