@@ -56,7 +56,7 @@
 * [0700. Search in a Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0700.-Search-in-a-Binary-Search-Tree)
 * [0108. Convert Sorted Array to Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0108.-Convert-Sorted-Array-to-Binary-Search-Tree)
 * [0109. Convert Sorted List to Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0109.-Convert-Sorted-List-to-Binary-Search-Tree)
-
+* [0235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/chasel2361/leetcode/wiki/0235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree)
 ## Array
 * [0283. Move Zeros](https://github.com/chasel2361/leetcode/wiki/0283.-Move-Zeros)
 * [0189. Rotate Array](https://github.com/chasel2361/leetcode/wiki/0189.-Rotate-Array)
